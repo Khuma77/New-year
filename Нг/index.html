@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С Новым годом</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Снег -->
+  <div class="snow-container" id="snowContainer"></div>
+
+  <!-- Экран 1: Вход -->
+  <div class="screen active" id="screen1">
+    <div class="content">
+      <h1 class="title fade-in">С Новым годом, Дорогая</h1>
+      <p class="subtitle fade-in-delay">Этот маленький сайт — как тёплое письмо</p>
+      <button class="btn-primary fade-in-delay-2" onclick="goToScreen(2)">Открыть</button>
+    </div>
+  </div>
+
+  <!-- Экран 2: Письмо -->
+  <div class="screen" id="screen2">
+    <div class="content letter-content">
+      <div class="letter-text" id="letterText"></div>
+      <button class="btn-secondary hidden" id="continueBtn" onclick="goToScreen(3)">Продолжить</button>
+    </div>
+  </div>
+
+  <!-- Экран 3: Желание -->
+  <div class="screen" id="screen3">
+    <div class="content">
+      <div class="wish-card fade-in">
+        <h2 class="wish-title">Если загадать желание в тишине,</h2>
+        <p class="wish-subtitle">оно обязательно найдёт дорогу.</p>
+        <div class="wish-input-wrapper">
+          <textarea class="wish-input" rows="4" placeholder="Можешь оставить его здесь..."></textarea>
+        </div>
+        <button class="btn-secondary" onclick="goToScreen(4)">Дальше</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Экран 4: Финал -->
+  <div class="screen" id="screen4">
+    <div class="content">
+      <h1 class="final-title fade-in">С Новым 2026 годом</h1>
+      <p class="final-subtitle fade-in-delay">Пусть он будет добрым</p>
+      <p class="final-signature fade-in-delay-2">— с теплом</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
